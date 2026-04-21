@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Open Source Competitions Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 Open Source Competitions</h1>
+        <p>Explore, Contribute, Grow 🚀</p>
+    </header>
+
+    <section class="cards">
+
+        <div class="card">
+            <h2>Google Summer of Code (GSoC)</h2>
+            <p>Global program where students contribute to open-source projects under mentorship.</p>
+            <span>Duration: 12+ weeks</span>
+        </div>
+
+        <div class="card">
+            <h2>GirlScript Summer of Code (GSSoC)</h2>
+            <p>Indian open-source program encouraging students to contribute to real projects.</p>
+            <span>Duration: 3 months</span>
+        </div>
+
+        <div class="card">
+            <h2>Hacktoberfest</h2>
+            <p>Month-long open-source celebration encouraging contributions via GitHub.</p>
+            <span>Duration: October</span>
+        </div>
+
+        <div class="card">
+            <h2>MLH Fellowship</h2>
+            <p>Remote open-source fellowship for developers worldwide.</p>
+            <span>Duration: 12 weeks</span>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Made with ❤️ for Open Source Learners</p>
+    </footer>
+
+</body>
+</html>
